@@ -44,3 +44,10 @@ You don’t have to ever use `eject`. The curated feature set is suitable for sm
 You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
 
 To learn React, check out the [React documentation](https://reactjs.org/).
+
+<img width="1919" height="1079" alt="Screenshot_1" src="https://github.com/user-attachments/assets/c4b14493-4375-4310-9c46-d941239fd346" />
+<img width="1919" height="1079" alt="Screenshot_2" src="https://github.com/user-attachments/assets/8f730774-7b2b-4804-891e-307daca8ba79" />
+<img width="1919" height="1079" alt="Screenshot_3" src="https://github.com/user-attachments/assets/b4176400-a313-41f5-b6a0-c68ae37d6494" />
+<img width="1919" height="1079" alt="Screenshot_4" src="https://github.com/user-attachments/assets/bf3c69f7-a23f-44b9-98c9-f4b82cd153dc" />
+<img width="1917" height="1079" alt="Screenshot_5" src="https://github.com/user-attachments/assets/c5458045-4be5-438c-894f-bb915fa41ca0" />
+
